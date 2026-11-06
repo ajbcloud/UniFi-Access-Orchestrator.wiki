@@ -1,4 +1,3 @@
-# Test Tools
 
 Use this tab to prove a rule works before someone tries it at the door.
 

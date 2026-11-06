@@ -1,4 +1,3 @@
-# User Settings (Keypad PINs and Groups)
 
 This tab has two jobs: giving people a keypad PIN on the deadbolts, and naming your UniFi groups.
 

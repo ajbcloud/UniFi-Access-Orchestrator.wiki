@@ -1,4 +1,3 @@
-# Alerts and the Config File
 
 ## Where files live
 

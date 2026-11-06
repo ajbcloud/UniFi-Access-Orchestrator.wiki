@@ -1,4 +1,3 @@
-# Live Events
 
 Live Events is the running log of everything the orchestrator sees and does. New rows stream in as they happen, so it's the best place to watch while someone tests a badge or an intercom call.
 

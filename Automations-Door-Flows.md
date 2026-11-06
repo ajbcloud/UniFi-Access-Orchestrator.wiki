@@ -1,4 +1,3 @@
-# Automations (Door Flows)
 
 All automation is built on this tab. Each door gets one card, and each card reads like a sentence: **when** someone enters (or a doorbell is answered) at this door, **do** these actions.
 

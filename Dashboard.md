@@ -1,4 +1,3 @@
-# Dashboard
 
 The Dashboard tab is the first thing you see. It answers one question quickly: is the orchestrator connected and doing its job?
 

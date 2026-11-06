@@ -1,4 +1,3 @@
-# Visual Designer
 
 The Visual Designer draws every door flow as a map. It's read-only on purpose: all edits happen on the door's card on the [Automations](Automations-Door-Flows) tab, so there's only ever one place a rule lives.
 

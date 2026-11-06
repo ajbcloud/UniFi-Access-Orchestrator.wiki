@@ -1,4 +1,3 @@
-# Devices (Z-Wave Deadbolts)
 
 The Devices tab is the hardware side: the Z-Wave USB stick, pairing deadbolts, and the list of doors the controller reported.
 

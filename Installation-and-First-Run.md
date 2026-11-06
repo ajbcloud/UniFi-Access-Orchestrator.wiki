@@ -1,4 +1,3 @@
-# Installation and First Run
 
 ## What you need first
 

@@ -1,4 +1,3 @@
-# Troubleshooting
 
 Start with two quick checks. On the [Dashboard](Dashboard), is the controller **Connected** and the event source **connected**? On [Test Tools](Test-Tools#test-door-unlock), does a test unlock open the door? Those two answers narrow almost every problem down.
 
